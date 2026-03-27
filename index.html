@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Black Pirate Burger - Hamburguer artesanal com pao black servido em pratos-navio. Uma experiencia pirata que voce nunca esquece.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Black Pirate Burger | Hamburguer Artesanal Pirata</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">&#9760;</span>
+        <span class="nav__logo-text">Black Pirate</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">A Bordo</a></li>
+        <li><a href="#menu">Cardapio</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#reviews">Tripulacao</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#order" class="btn btn--primary nav__cta">Pedir Agora</a>
+      <button class="nav__hamburger" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__pirate-decor">
+      <img src="https://images.pexels.com/photos/1270184/pexels-photo-1270184.jpeg?w=500&q=70" alt="" class="hero__skull-decor" aria-hidden="true" loading="eager">
+    </div>
+    <div class="hero__content">
+      <p class="hero__tag">&#9760; Hamburgueria Tematica Pirata</p>
+      <h1 class="hero__title">Sabor que conquista.<br><span class="gold">Apresentacao que hipnotiza.</span></h1>
+      <p class="hero__sub">Paes black artesanais. Servidos em pratos-navio. Uma experiencia gastronomica que nenhuma foto faz justica.</p>
+      <div class="hero__ctas">
+        <a href="#order" class="btn btn--primary btn--lg">Fazer Meu Pedido</a>
+        <a href="#menu" class="btn btn--outline btn--lg">Ver Cardapio</a>
+      </div>
+      <div class="hero__proof">
+        <div class="hero__proof-item">
+          <strong>4.9</strong><span>&#9733; Google</span>
+        </div>
+        <div class="hero__proof-divider"></div>
+        <div class="hero__proof-item">
+          <strong>12K+</strong><span>Pedidos/mes</span>
+        </div>
+        <div class="hero__proof-divider"></div>
+        <div class="hero__proof-item">
+          <strong>98%</strong><span>Voltam a pedir</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Descer</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </header>
+
+  <!-- PROBLEM / ABOUT -->
+  <section class="section section--problem" id="about">
+    <div class="container">
+      <p class="section__tag">O Problema</p>
+      <h2 class="section__title">Cansado de hamburguer <span class="gold">sem alma?</span></h2>
+      <div class="problem__grid">
+        <div class="problem__card">
+          <div class="problem__img">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=250&fit=crop&q=80" alt="Burger generico sem graca" loading="lazy">
+          </div>
+          <h3>Pao industrializado</h3>
+          <p>Aquele pao branco sem gosto que desmancha antes de voce dar a segunda mordida.</p>
+        </div>
+        <div class="problem__card">
+          <div class="problem__img">
+            <img src="https://images.pexels.com/photos/6995262/pexels-photo-6995262.jpeg?w=400&h=250&fit=crop" alt="Embalagem de isopor generica" loading="lazy">
+          </div>
+          <h3>Apresentacao zero</h3>
+          <p>Embalagem de isopor, guardanapo de papel e um "bom apetite" mecanico. So isso.</p>
+        </div>
+        <div class="problem__card">
+          <div class="problem__img">
+            <img src="https://images.pexels.com/photos/6643006/pexels-photo-6643006.jpeg?w=400&h=250&fit=crop" alt="Pessoa entediada comendo" loading="lazy">
+          </div>
+          <h3>Experiencia generica</h3>
+          <p>Mais um burger igual a todos os outros. Nada que faca voce querer postar, contar ou voltar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION / DIFERENCIAIS -->
+  <section class="section section--solution">
+    <div class="container">
+      <p class="section__tag">A Solucao</p>
+      <h2 class="section__title">Cada mordida e uma <span class="gold">aventura.</span></h2>
+      <div class="solution__grid">
+        <div class="solution__card" data-animate>
+          <div class="solution__card-img">
+            <img src="https://images.pexels.com/photos/5175539/pexels-photo-5175539.jpeg?w=600&h=350&fit=crop" alt="Paes black artesanais" loading="lazy">
+          </div>
+          <div class="solution__card-body">
+            <div class="solution__number">01</div>
+            <h3>Pao Black Artesanal</h3>
+            <p>Massa negra feita com carvao ativado. Crocante por fora, macio por dentro. Sabor e estetica em perfeito equilibrio.</p>
+          </div>
+        </div>
+        <div class="solution__card" data-animate>
+          <div class="solution__card-img">
+            <img src="https://images.pexels.com/photos/13573666/pexels-photo-13573666.jpeg?w=600&h=350&fit=crop" alt="Hamburguer gourmet em prato especial" loading="lazy">
+          </div>
+          <div class="solution__card-body">
+            <div class="solution__number">02</div>
+            <h3>Servido em Pratos-Navio</h3>
+            <p>Seu burger chega navegando num prato esculpido em formato de navio pirata. Cada detalhe pensado para a experiencia.</p>
+          </div>
+        </div>
+        <div class="solution__card" data-animate>
+          <div class="solution__card-img">
+            <img src="https://images.pexels.com/photos/8442322/pexels-photo-8442322.jpeg?w=600&h=350&fit=crop" alt="Tesouro pirata - ingredientes nobres" loading="lazy">
+          </div>
+          <div class="solution__card-body">
+            <div class="solution__number">03</div>
+            <h3>Ingredientes de Butim</h3>
+            <p>Carnes nobres, molhos autorais secretos e combinacoes que so um pirata destemido ousaria criar.</p>
+          </div>
+        </div>
+        <div class="solution__card" data-animate>
+          <div class="solution__card-img">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&h=350&fit=crop&q=80" alt="Hamburguer instagramavel gourmet" loading="lazy">
+          </div>
+          <div class="solution__card-body">
+            <div class="solution__number">04</div>
+            <h3>Experiencia Instagramavel</h3>
+            <p>Do prato ao ambiente, cada elemento foi desenhado para render foto, story e memoria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE - PRATO NAVIO + TESOURO -->
+  <section class="section section--showcase">
+    <div class="container">
+      <p class="section__tag">O Diferencial</p>
+      <h2 class="section__title">Servido como um <span class="gold">verdadeiro butim.</span></h2>
+      <div class="showcase__grid">
+        <div class="showcase__item" data-animate>
+          <div class="showcase__img">
+            <img src="https://images.pexels.com/photos/13573666/pexels-photo-13573666.jpeg?w=800&q=80" alt="Hamburguer gourmet servido em prato especial" loading="lazy">
+          </div>
+          <div class="showcase__text">
+            <h3>O Prato-Navio</h3>
+            <p>Cada hamburguer chega navegando em um prato esculpido em formato de navio pirata. Nao e so comida — e uma cena que voce monta na mesa.</p>
+          </div>
+        </div>
+        <div class="showcase__item showcase__item--reverse" data-animate>
+          <div class="showcase__img">
+            <img src="https://images.pexels.com/photos/8442322/pexels-photo-8442322.jpeg?w=800&q=80" alt="Tesouro pirata com moedas de ouro" loading="lazy">
+          </div>
+          <div class="showcase__text">
+            <h3>Tesouro em Cada Detalhe</h3>
+            <p>Dos molhos secretos batizados com nomes piratas ate a apresentacao tematica completa — cada pedido e um bau de surpresas.</p>
+          </div>
+        </div>
+        <div class="showcase__item" data-animate>
+          <div class="showcase__img">
+            <img src="https://images.pexels.com/photos/5175539/pexels-photo-5175539.jpeg?w=800&q=80" alt="Hamburgueres com paes black artesanais" loading="lazy">
+          </div>
+          <div class="showcase__text">
+            <h3>Paes Black Artesanais</h3>
+            <p>Massa negra com carvao ativado. Crocante, bonito e com um sabor que nenhum pao branco consegue entregar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL BREAK - PIRATE SHIP -->
+  <div class="visual-break">
+    <img src="https://images.pexels.com/photos/343701/pexels-photo-343701.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Navio pirata ao por do sol" loading="lazy">
+    <div class="visual-break__overlay">
+      <p class="visual-break__text">"Um bom pirata nunca navega de estomago vazio."</p>
+    </div>
+  </div>
+
+  <!-- MENU / CARDAPIO -->
+  <section class="section section--menu" id="menu">
+    <div class="container">
+      <p class="section__tag">Cardapio</p>
+      <h2 class="section__title">Escolha seu <span class="gold">butim.</span></h2>
+      <div class="menu__grid">
+
+        <div class="menu__card" data-animate>
+          <div class="menu__card-img">
+            <div class="menu__card-badge">Mais Vendido</div>
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&h=500&fit=crop&q=80" alt="O Capitan - hamburguer artesanal com pao black" loading="lazy">
+          </div>
+          <div class="menu__card-body">
+            <div class="menu__card-header">
+              <h3>O Capitan</h3>
+              <span class="menu__price">R$ 42,90</span>
+            </div>
+            <p>Pao black, blend 200g, cheddar defumado, bacon caramelizado, molho do capitan e cebola roxa grelhada.</p>
+          </div>
+        </div>
+
+        <div class="menu__card" data-animate>
+          <div class="menu__card-img">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=800&h=500&fit=crop&q=80" alt="Barba Negra - hamburguer duplo premium" loading="lazy">
+          </div>
+          <div class="menu__card-body">
+            <div class="menu__card-header">
+              <h3>Barba Negra</h3>
+              <span class="menu__price">R$ 46,90</span>
+            </div>
+            <p>Pao black duplo, blend 300g, queijo brie, rucula, geleia de pimenta e crispy de alho negro.</p>
+          </div>
+        </div>
+
+        <div class="menu__card" data-animate>
+          <div class="menu__card-img">
+            <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=800&h=500&fit=crop&q=80" alt="Marujo - smash burger artesanal" loading="lazy">
+          </div>
+          <div class="menu__card-body">
+            <div class="menu__card-header">
+              <h3>Marujo</h3>
+              <span class="menu__price">R$ 38,90</span>
+            </div>
+            <p>Pao black, smash burger 2x100g, queijo prato, picles artesanal, maionese de ervas e tomate seco.</p>
+          </div>
+        </div>
+
+        <div class="menu__card" data-animate>
+          <div class="menu__card-img">
+            <div class="menu__card-badge">Novo</div>
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=800&h=500&fit=crop&q=80" alt="Kraken - hamburguer com camarao" loading="lazy">
+          </div>
+          <div class="menu__card-body">
+            <div class="menu__card-header">
+              <h3>Kraken</h3>
+              <span class="menu__price">R$ 52,90</span>
+            </div>
+            <p>Pao black, blend 250g, camarao empanado, cream cheese, molho teriaky pirata e cebolinha.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="menu__footer">
+        <a href="#order" class="btn btn--primary btn--lg">Ver Cardapio Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--steps" id="experience">
+    <div class="container">
+      <p class="section__tag">Como Funciona</p>
+      <h2 class="section__title">Do pedido ao <span class="gold">butim.</span></h2>
+      <div class="steps__grid">
+        <div class="steps__item" data-animate>
+          <div class="steps__icon">1</div>
+          <h3>Escolha seu Butim</h3>
+          <p>Navegue pelo cardapio e monte o pedido perfeito pelo app ou WhatsApp.</p>
+        </div>
+        <div class="steps__connector"></div>
+        <div class="steps__item" data-animate>
+          <div class="steps__icon">2</div>
+          <h3>Preparamos na Hora</h3>
+          <p>Cada burger e montado com ingredientes frescos no momento do pedido. Nada congelado.</p>
+        </div>
+        <div class="steps__connector"></div>
+        <div class="steps__item" data-animate>
+          <div class="steps__icon">3</div>
+          <h3>Entrega no Navio</h3>
+          <p>Seu pedido chega no prato-navio, pronto para devorar e fotografar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section--reviews" id="reviews">
+    <div class="container">
+      <p class="section__tag">Tripulacao</p>
+      <h2 class="section__title">O que dizem os <span class="gold">piratas.</span></h2>
+      <div class="reviews__grid">
+        <div class="review__card" data-animate>
+          <div class="review__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review__text">"Nunca vi um hamburguer tao bonito. Meu story bombou. E o sabor? Absurdo. Voltei 3 vezes no mesmo mes."</p>
+          <div class="review__author">
+            <div class="review__avatar">M</div>
+            <div>
+              <strong>Marina S.</strong>
+              <span>via Google</span>
+            </div>
+          </div>
+        </div>
+        <div class="review__card" data-animate>
+          <div class="review__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review__text">"O prato de navio e genial. Levei minha namorada e ela pirou. Experiencia completa, nao e so um lanche."</p>
+          <div class="review__author">
+            <div class="review__avatar">R</div>
+            <div>
+              <strong>Rafael T.</strong>
+              <span>via iFood</span>
+            </div>
+          </div>
+        </div>
+        <div class="review__card" data-animate>
+          <div class="review__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review__text">"O Kraken com camarao e criminoso de tao bom. Melhor burger artesanal que ja comi. Entrega rapida tambem."</p>
+          <div class="review__author">
+            <div class="review__avatar">J</div>
+            <div>
+              <strong>Julia M.</strong>
+              <span>via Instagram</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--faq" id="faq">
+    <div class="container">
+      <p class="section__tag">FAQ</p>
+      <h2 class="section__title">Perguntas <span class="gold">frequentes.</span></h2>
+      <div class="faq__list">
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>O pao black tem gosto diferente?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>O carvao ativado usado na massa nao altera o sabor — ele da a cor escura e uma crocancia unica. O gosto e de um pao artesanal premium, levemente amanteigado.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>Voces entregam? Qual a area?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Entregamos em toda a regiao metropolitana. Consulte a disponibilidade pelo nosso WhatsApp ou app de delivery.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>O prato-navio vai junto na entrega?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>O prato-navio e exclusivo para pedidos no salao. Na entrega, usamos embalagens tematicas premium que mantem a experiencia pirata.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>Tem opcao vegetariana?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Temos o "Marujo Verde" — burger de cogumelos com queijo gruyere no pao black. Mesmo nível de experiencia, sem carne.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span>Posso reservar mesa?</span>
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Reservas pelo WhatsApp ou Instagram. Recomendamos reservar com antecedencia nos fins de semana — a demanda e alta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section section--cta" id="order">
+    <div class="container">
+      <div class="cta__box">
+        <span class="cta__skull">&#9760;</span>
+        <h2 class="cta__title">Pronto pra zarpar?</h2>
+        <p class="cta__sub">Faca seu pedido agora e descubra por que 12 mil pessoas ja embarcaram nessa tripulacao todo mes.</p>
+        <div class="cta__buttons">
+          <a href="#" class="btn btn--primary btn--lg">Pedir pelo WhatsApp</a>
+          <a href="#" class="btn btn--outline btn--lg">Pedir pelo iFood</a>
+        </div>
+        <p class="cta__note">Primeira compra? Frete gratis na sua regiao.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">&#9760; Black Pirate Burger</span>
+          <p>Hamburguer artesanal com alma pirata. Paes black, pratos-navio e sabor que conquista.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegacao</h4>
+          <a href="#about">A Bordo</a>
+          <a href="#menu">Cardapio</a>
+          <a href="#experience">Experiencia</a>
+          <a href="#reviews">Tripulacao</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <a href="#">WhatsApp</a>
+          <a href="#">Instagram</a>
+          <a href="#">iFood</a>
+          <a href="#">Rappi</a>
+        </div>
+        <div class="footer__col">
+          <h4>Horarios</h4>
+          <p>Ter a Dom: 18h - 00h</p>
+          <p>Segunda: Fechado</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Black Pirate Burger. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
